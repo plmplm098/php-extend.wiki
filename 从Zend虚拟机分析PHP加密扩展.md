@@ -1,5 +1,3 @@
-## 从Zend虚拟机分析PHP加密扩展
-
 原文链接：https://blog.zsxsoft.com/post/40
 
 这次RCTF2019中，我出了一题SourceGuardian解密。和Hook `zend_compile_string`就能解决`php_screw`、`php-beast`等扩展一样，没有对PHP总体的执行流程做出较大更改的扩展，依然有通用的（或是较为通用的）破解方案。这其中，SourceGuardian就是一个例子。这篇文章将从Zend虚拟机的角度来谈这一类加密的破解方案。
