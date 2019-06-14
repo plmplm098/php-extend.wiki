@@ -1,4 +1,4 @@
-原文地址：https://blog.zsxsoft.com/post/40
+原文链接：https://blog.zsxsoft.com/post/40
 
 这次RCTF2019中，我出了一题SourceGuardian解密。和Hook `zend_compile_string`就能解决`php_screw`、`php-beast`等扩展一样，没有对PHP总体的执行流程做出较大更改的扩展，依然有通用的（或是较为通用的）破解方案。这其中，SourceGuardian就是一个例子。这篇文章将从Zend虚拟机的角度来谈这一类加密的破解方案。
 
@@ -144,7 +144,7 @@ ionCube 10的原理不同，不知道为什么一定会segfault，懒得看了.j
 
 Swoole Compiler的强度还是比SourceGuardian强很多的。尽管如此，在一定程度上可以用这种方式来dump出某些明文字符串，只是，好像哪儿不对。
 
-![](https://img-blog.csdnimg.cn/20190614211454481.png)
+![](https://img-blog.csdnimg.cn/20190614220813296.png)
 
 根据Swoole作者所说：<https://www.zhihu.com/question/20142620>
 
